@@ -2,8 +2,6 @@
 
 A network diagnostic tool written in Zig that visualizes the complete journey of your network traffic from your computer to any destination.
 
-**Author:** Syaeful Bahri ([@harmoniousmoss](https://github.com/harmoniousmoss))
-
 ## Features
 
 - **DNS Resolution**: Resolves domain names to IP addresses
